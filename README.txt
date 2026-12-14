@@ -1,25 +1,20 @@
 CAKE BLISS - STATIC MULTI-PAGE WEBSITE
 
 Pages:
-- index.html (Home)
-- menu.html (Our Menu)
-- about.html (About Us)
-- gallery.html (Gallery)
-- contact.html (Contact / enquiry form)
+- index.html: Home
+- about.html: About the bakery
+- products.html: Cake menu and sample prices
+- gallery.html: Photo gallery
+- contact.html: Contact details and email-based enquiry form
 
 How to use:
-1. Extract the ZIP file.
-2. Keep the assets folder, all HTML files, style.css and script.js together.
-3. Open index.html in a browser to view the website.
-4. To publish it, upload the complete folder to any static hosting service.
+1. Extract cake_bliss_website.zip.
+2. Open index.html in a web browser.
+3. Edit the HTML files to change text, products, prices and contact details.
+4. Replace assets/cake-bliss-logo.png to use a different logo.
 
-Customise:
-- The supplied Cake Bliss logo is saved as assets/cake-bliss-logo.png.
-- Edit the sample menu items in menu.html and replace sample prices with your actual prices.
-- Add your real address, phone/WhatsApp number and email in contact.html.
-- Replace the emoji gallery tiles in gallery.html with your own cake photos.
-- Update colours and fonts in style.css if needed.
+No database, backend, framework or installation is required.
+The contact form uses mailto and opens the visitor's email application; it does not store submissions.
+The product order buttons take visitors to the contact page with the selected product pre-filled.
 
-Important:
-This is a basic HTML/CSS/JavaScript website. It does not use a database or backend.
-The contact form is a front-end demo only; it does not store or send enquiries.
+Note: Contact details and product prices are sample content. Update them before publishing.
